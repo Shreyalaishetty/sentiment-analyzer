@@ -1,0 +1,4 @@
+text,label,score,timestamp
+"""I absolutely love this product!""",POSITIVE,0.999886155128479,2025-09-09T14:56:29.937219
+"""The book is okay, nothing special.""",NEGATIVE,0.9975817203521729,2025-09-09T14:57:01.554019
+"""It is an average day.""",neutral,0.7196143269538879,2025-09-09T15:05:13.725653

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>All Reviews</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>All Reviews</h1>
+        {% if message %}
+            <p>{{ message }}</p>
+            <a href="/">Go back</a>
+        {% else %}
+            <div>
+                <a href="/">→ Analyze new</a> |
+                <a href="/download">Download CSV</a>
+            </div>
+            <h3>Distribution</h3>
+            {% if chart_html %}
+                {{ chart_html | safe }}
+            {% endif %}
+            <h3>Stored Rows</h3>
+            <div>
+                {{ table_html | safe }}
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html>

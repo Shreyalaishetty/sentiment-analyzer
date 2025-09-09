@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Analysis Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Sentiment Result</h1>
+        <p><strong>Text:</strong> {{ text }}</p>
+        <p><strong>Label:</strong> {{ label }}</p>
+        <p><strong>Confidence:</strong> {{ score }}</p>
+        <br>
+        <a href="/">🔙 Analyze Another</a>
+        <br><br>
+        <a href="/all">📊 View All Reviews</a>
+    </div>
+</body>
+</html>
